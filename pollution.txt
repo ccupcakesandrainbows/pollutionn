@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pollution Awareness</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  background-color: #f4f9f9;
+  color: #333;
+}
+header {
+  background: #2a9d8f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+section {
+  padding: 20px;
+  margin: 10px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+h2 {
+  color: #2a9d8f;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #264653;
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Pollution Awareness</h1>
+  <p>Understanding Pollution and How We Can Help</p>
+</header>
+
+<section>
+  <h2>What is Pollution?</h2>
+  <p>Pollution is when a harmful substance or any kind of energy gets introduced to the environment. Although at first it may seem nonthreatening, it is a very serious and global issue affecting our environment, ecosystems, and human health.</p>
+  <p>There are seven major types of pollution: air pollution, water pollution, soil contamination, light pollution, noise pollution, thermal pollution, and radioactive contamination.</p>
+</section>
+
+<section>
+  <h2>Types of Pollution</h2>
+  <p><strong>Air Pollution:</strong> Releases harmful gases into the air, causing respiratory issues, smog, and global warming.</p>
+  <p><strong>Water Pollution:</strong> Toxic substances enter water bodies, making them unsafe for humans and aquatic life.</p>
+  <p><strong>Soil Contamination:</strong> Degrades land and soil, making it unusable and harmful for wildlife.</p>
+  <p><strong>Light Pollution:</strong> Excessive artificial light disrupts natural darkness and wastes energy.</p>
+  <p><strong>Noise Pollution:</strong> Excessive noise above safe levels can cause long-term hearing damage.</p>
+  <p><strong>Thermal Pollution:</strong> Changes in temperature caused by human activities affect air and water systems.</p>
+  <p><strong>Radioactive Contamination:</strong> Release of radioactive materials harms ecosystems and living organisms.</p>
+</section>
+
+<section>
+  <h2>What Causes Pollution?</h2>
+  <p>Pollution is mainly caused by human activities, both individual and industrial. Everyday waste habits contribute more than we think.</p>
+  <p>Improper disposal of items like batteries and electronic waste can lead to harmful chemicals leaking into the soil and groundwater.</p>
+</section>
+
+<section>
+  <h2>What Can We Do?</h2>
+  <p>If we do not take action, pollution will lead to serious consequences including environmental damage, loss of wildlife, and health risks.</p>
+  <p>Small actions like recycling properly, reducing waste, and conserving energy can make a big difference for future generations.</p>
+</section>
+
+<footer>
+  <p>© 2026 Pollution Awareness Project</p>
+</footer>
+
+</body>
+</html>
